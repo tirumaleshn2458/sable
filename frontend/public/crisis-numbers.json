@@ -1,0 +1,9 @@
+{
+  "US": {
+    "label": "988 Suicide & Crisis Lifeline",
+    "phone": "988",
+    "callHref": "tel:988",
+    "textHref": "sms:988"
+  }
+}
+

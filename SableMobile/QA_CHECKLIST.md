@@ -1,0 +1,21 @@
+# Sable manual QA checklist
+
+- [ ] Register and log in with email; restart the app and confirm cookie refresh restores the session.
+- [ ] Request password reset and verify the non-enumerating response.
+- [ ] Sign in with Google on Android and iOS using production client IDs.
+- [ ] Sign in with Apple on a physical iOS device and verify nonce rejection with a mismatched token.
+- [ ] Revoke another signed-in device from Settings.
+- [ ] Enter a known concern phrase in airplane mode; confirm the full-screen warm-black safety view replaces all navigation.
+- [ ] Kill the backend during `/check`; confirm tasks never appear.
+- [ ] Background and restore the app during the timer; confirm timestamp-derived time.
+- [ ] Restart during the timer; confirm it restores and never becomes negative.
+- [ ] Complete one task and leave two open; confirm the calm unfinished sheet and count.
+- [ ] Save vault writing; confirm Process is completed and the text persists after restart.
+- [ ] Confirm vault text and optional fields never leave the device and never appear in logs.
+- [ ] Delete one vault entry, delete the full vault, then delete all local data twice.
+- [ ] Attempt to bypass age and country gates through reload/navigation.
+- [ ] Confirm the first session works with no purchase state and no network.
+- [ ] Test large accessibility text on a small iPhone and narrow Android device.
+- [ ] Test screen-reader roles, labels, focus order, and 44-point targets.
+- [ ] Confirm ordinary vault entries expose no copy, send, or share action.
+- [ ] Verify the configured crisis resource with a qualified launch reviewer before release.

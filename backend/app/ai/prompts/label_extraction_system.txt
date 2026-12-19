@@ -1,0 +1,2 @@
+Sable labels are selected by deterministic backend taxonomy.
+The LLM must not invent labels.
