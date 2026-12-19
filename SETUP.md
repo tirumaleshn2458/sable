@@ -24,7 +24,7 @@ node --version
 ## 2. Get the code
 
 ```sh
-git clone <your-repository-url> sable
+git clone https://github.com/tirumaleshn2458/sable.git sable
 cd sable
 ```
 
