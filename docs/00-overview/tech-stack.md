@@ -2,6 +2,11 @@
 
 [Docs](../README.md) › Overview
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/built-with-dark.svg">
+  <img alt="Technologies used in Sable" src="../../assets/readme/built-with-light.svg" width="100%">
+</picture>
+
 | Layer | Choice | Why it is here |
 | --- | --- | --- |
 | Web app | React 19 and Vite, TypeScript | Fast build, typed UI |

@@ -8,6 +8,11 @@
 - Respect the person's hard limits and chosen preferences.
 - Never return a half-valid answer.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/tasks-flow-dark.svg">
+  <img alt="Four steps: check on the device, safety check, generate, validate and save." src="../../assets/readme/tasks-flow-light.svg" width="100%">
+</picture>
+
 ## Inputs
 
 The request carries the moment type, the situation text (up to 500 characters), where the person is, how private the place is, whether they are travelling, their next responsibility, a compiled profile of the preferences they chose in onboarding, and a bounded history of recent tasks. The history lets the generator avoid repeating or re-offering tasks the person rejected.

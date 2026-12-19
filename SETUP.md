@@ -166,7 +166,7 @@ Google and Apple sign-in need their own client identifiers and platform setup. S
 
 ## 10. Using a real model
 
-Set `LLM_MODE=openai` and `OPENAI_API_KEY` in `.env`. Pilot and production require this mode. Never commit `.env`. The README covers pilot and production hosting.
+Set `LLM_MODE=openai` and `OPENAI_API_KEY` in `.env`. Pilot and production require this mode. Never commit `.env`. OPERATIONS.md covers pilot and production hosting.
 
 ## Troubleshooting
 

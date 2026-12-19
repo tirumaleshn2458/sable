@@ -7,6 +7,11 @@
 - The web vault, where a person writes things they do not want to send, stays on the device and is encrypted there.
 - What reaches the server is limited to what task generation needs, and the person can delete it.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/data-boundary-dark.svg">
+  <img alt="Three columns: on the device, sent for a request, stored in MongoDB." src="../../assets/readme/data-boundary-light.svg" width="100%">
+</picture>
+
 ## What lives where
 
 | Data | Where | Notes |

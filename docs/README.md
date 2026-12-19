@@ -22,6 +22,7 @@ How a private, single-session intervention app was designed, and why. These docu
 | Operations | [Testing strategy](07-infra-ops/testing-strategy.md) | Layers and gaps |
 | Operations | [Observability](07-infra-ops/observability.md) | What can be seen |
 | Decisions | [003](04-decisions/003-llm-provider-interface.md), [004](04-decisions/004-hosted-model-in-production.md), [005](04-decisions/005-cookie-sessions-with-csrf.md) | Provider interface, production model, cookie sessions |
+| Product | [Features](08-product/features.md) | What a person can do, by job |
 | Style | [Documentation standard](STYLE.md) | Rules for these documents |
 | Gaps | [Known gaps](known-gaps.md) | What is unfinished or limited |
 

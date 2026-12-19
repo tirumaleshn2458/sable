@@ -8,6 +8,13 @@
 - Use one small API with no microservices.
 - Behave the same way locally and in production, so the browser always calls relative API paths.
 
+## Diagram
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/architecture-dark.svg">
+  <img alt="System architecture. The web app and the mobile app call one FastAPI service, which stores data in MongoDB and reaches a language model through a provider layer." src="../../assets/readme/architecture-light.svg" width="100%">
+</picture>
+
 ## Deployable units
 
 | Unit | Role |
