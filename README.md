@@ -109,3 +109,7 @@ The legacy access-code route remains for development/test compatibility while th
 - The current Starlette test client emits a deprecation warning while upstream transitions from httpx to httpx2; runtime behavior and tests pass.
 
 See `BUILD_STATUS.md` for the exact validation record.
+
+## Documentation and license
+
+Design documentation, covering architecture, data boundaries, systems, decisions and known gaps, is in the `docs` folder and is licensed under CC BY 4.0. The source code is licensed under MIT, see `LICENSE`.

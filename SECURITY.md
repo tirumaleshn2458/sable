@@ -8,13 +8,15 @@ The eight-digit code route is now a legacy compatibility path for development/te
 
 Sessions use signed, HttpOnly cookies that contain only opaque session IDs. Pilot and production cookies are Secure and SameSite=Lax. State-changing authenticated requests use a double-submit CSRF token. Rotate `SESSION_SECRET` to invalidate all sessions and refresh cookies after suspected exposure.
 
-## Local vault
+## Vaults
 
-Vault text never enters profile, intervention, analytics, logging, or error-reporting payloads. It is encrypted in IndexedDB with a random locally stored AES-GCM key. Encryption protects stored records from casual inspection but cannot protect against malicious code executing in the same browser origin. Clearing site data removes the key and may permanently destroy the vault.
+The web app keeps its vault in IndexedDB, encrypted with a random locally stored AES-GCM key. Encryption protects stored records from casual inspection but cannot protect against malicious code executing in the same browser origin. Clearing site data removes the key and may permanently destroy the vault.
+
+The account-based flow, used by the mobile app, saves a written task entry (up to 3,000 characters) to the API. The API stores it with the account as plain text in MongoDB. The vault deletion endpoint and the account data deletion endpoint remove it.
 
 ## LLM boundary
 
-The full sentence may be sent only to `/api/safety/check`, then to the selected LLM provider for transient classification. The backend does not log prompts, bodies, or output text. Intervention generation receives only mode, time bucket, session-frequency bucket, weekly-open bucket, and country. Provider failures and malformed safety output fail closed.
+The situation text (up to 500 characters) is sent to the safety endpoint for transient classification and, when generation proceeds, to the selected LLM provider as part of the generation prompt, together with coarse context. The backend does not log prompts, request bodies, or generated task text by default. The text is stored with the session and sequence records in MongoDB as the original input and is returned in the account's history. The history and data deletion endpoints remove it. Provider failures and malformed safety output fail closed.
 
 ## Network and application controls
 
