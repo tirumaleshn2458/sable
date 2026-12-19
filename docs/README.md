@@ -14,6 +14,15 @@ How a private, single-session intervention app was designed, and why. These docu
 | Systems | [Accounts and sessions](05-systems/accounts-and-sessions.md) | Sign-in, cookies, refresh rotation |
 | Decisions | [001 Keep the vault on the device](04-decisions/001-local-vault.md) | Why vault text is encrypted locally |
 | Decisions | [002 Safety fails closed](04-decisions/002-safety-fails-closed.md) | Why a failed check blocks generation |
+| Overview | [Tech stack](00-overview/tech-stack.md) | Choices and why |
+| API | [API reference](03-api/api-reference.md) | Routes by job |
+| Security | [Request protections](06-integrations-security/request-protections.md) | Limits, headers, rate limits |
+| Security | [Model provider integration](06-integrations-security/model-provider-integration.md) | What leaves the system |
+| Operations | [Deployment](07-infra-ops/deployment.md) | Hosting and environments |
+| Operations | [Testing strategy](07-infra-ops/testing-strategy.md) | Layers and gaps |
+| Operations | [Observability](07-infra-ops/observability.md) | What can be seen |
+| Decisions | [003](04-decisions/003-llm-provider-interface.md), [004](04-decisions/004-hosted-model-in-production.md), [005](04-decisions/005-cookie-sessions-with-csrf.md) | Provider interface, production model, cookie sessions |
+| Style | [Documentation standard](STYLE.md) | Rules for these documents |
 | Gaps | [Known gaps](known-gaps.md) | What is unfinished or limited |
 
 ## Conventions
