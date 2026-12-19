@@ -110,6 +110,10 @@ The legacy access-code route remains for development/test compatibility while th
 
 See `BUILD_STATUS.md` for the exact validation record.
 
+## Setup
+
+Step-by-step instructions for Windows, macOS and Linux are in [SETUP.md](SETUP.md).
+
 ## Documentation and license
 
 Design documentation, covering architecture, data boundaries, systems, decisions and known gaps, is in the `docs` folder and is licensed under CC BY 4.0. The source code is licensed under MIT, see `LICENSE`.

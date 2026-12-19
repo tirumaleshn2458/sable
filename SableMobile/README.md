@@ -2,7 +2,7 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 
 # Sable Mobile
 
-Local-first React Native application for interrupting breakup-related urges. There is no account, chat, analytics SDK, notification system, or cloud vault.
+React Native application for interrupting breakup-related urges. It signs in to the Sable API and calls its safety, intervention, vault and history routes. See the repository's SECURITY.md and docs for what is sent to the server and stored there.
 
 ## Setup
 
